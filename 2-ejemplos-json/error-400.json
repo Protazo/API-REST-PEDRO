@@ -1,0 +1,10 @@
+{
+  "codigo": "VALIDATION_ERROR",
+  "mensaje": "Hay varios errores",
+  "errores": [
+    {
+      "codigo": "NOT_FOUND",
+      "mensaje": "No se ha encontrado la reserva"
+    }
+  ]
+}
