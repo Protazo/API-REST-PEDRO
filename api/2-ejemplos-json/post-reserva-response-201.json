@@ -1,0 +1,13 @@
+{
+	"id_recurso": 3,
+	"nombre_recurso": "Sala de juntas 1",
+	"id_reserva_local": 2,
+	"id_usuario": 31,
+	"fecha": "2026-05-02",
+	"hora_inicio": "12:00:00",
+	"hora_fin": "14:00:00",
+	"coste": 34.50,
+	"numero_plazas": 4,
+	"motivo": "Reunión empresa",
+	"observaciones": "Nuevo proyecto de la empresa"
+}
